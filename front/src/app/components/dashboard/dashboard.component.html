@@ -1,0 +1,62 @@
+<div class="dashboard" [ngClass]="themeClass">
+  <!-- ===== HEADER ===== -->
+  <div class="header">
+    <button class="back" (click)="go('/')">
+      <span class="material-icons">arrow_back</span>
+      Cambiar Rol
+    </button>
+
+    <div class="headline">
+      <h2>Dashboard</h2>
+      <p>Sistema de Prácticas Pedagógicas</p>
+    </div>
+
+    <div class="spacer"></div>
+  </div>
+
+  <!-- ===== USER CARD ===== -->
+  <mat-card class="user-card elev">
+    <div class="avatar">
+      <span class="material-icons">{{ user.icon }}</span>
+    </div>
+    <div class="user-texts">
+      <h3>{{ user.roleLabel }}</h3>
+      
+    </div>
+  </mat-card>
+
+  <!-- ===== GRID DE OPCIONES ===== -->
+  <div class="cards">
+    @for (c of cards; track c.title) {
+      <mat-card class="option-card elev card-click" (click)="go(c.route)">
+        <div class="opt-top">
+          <div class="opt-icon">
+            <span class="material-icons">{{ c.icon }}</span>
+          </div>
+          <h3>{{ c.title }}</h3>
+        </div>
+
+        @if (c.desc) {
+          <p class="opt-desc">{{ c.desc }}</p>
+        }
+
+        @if (c.subItems?.length) {
+          <div class="sublist">
+            @for (s of c.subItems; track s.title) {
+              <div class="subitem" (click)="$event.stopPropagation(); go(s.route)">
+                <div class="subitem-title">{{ s.title }}</div>
+                @if (s.desc) {
+                  <div class="subitem-desc">{{ s.desc }}</div>
+                }
+              </div>
+            }
+          </div>
+        }
+
+        <button mat-stroked-button class="opt-btn" (click)="$event.stopPropagation(); go(c.route)">
+          Acceder
+        </button>
+      </mat-card>
+    }
+  </div>
+</div>

@@ -1,0 +1,449 @@
+/* Contenedor base */
+.Container { max-width: 1120px; margin: 16px auto; padding: 0 16px; }
+.Section { margin-top: 8px; }
+
+/* Header */
+.Header { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+.BtnAdd { border-radius: 10px; white-space: nowrap; }
+.Headline h1 { margin: 0; font-size: 28px; font-weight: 600; color: #1f2937; }
+.Muted { color: #64748b; font-size: 14px; margin: 4px 0 0; }
+.Spacer { flex: 1 1 auto; }
+
+/* Card base */
+.Elev { 
+  border: 1px solid #e5e7eb; 
+  border-radius: 12px; 
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Filtros de búsqueda */
+.FiltersCard {
+  margin-bottom: 24px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.FiltersCard mat-card-header {
+  padding: 20px 20px 0;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 20px;
+}
+
+.FiltersCard mat-card-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+}
+
+.FiltersCard mat-card-content {
+  padding: 0 20px 20px;
+}
+
+.FiltersGrid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 16px;
+  align-items: end;
+}
+
+.SearchField { min-width: 300px; }
+.FilterField { min-width: 180px; }
+
+@media (max-width: 768px) {
+  .FiltersGrid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .SearchField,
+  .FilterField { min-width: auto; }
+}
+
+/* Lista de asignaciones */
+.AssignmentsList { display: flex; flex-direction: column; gap: 16px; }
+
+.AssignmentCard {
+  background: white;
+  transition: all 0.2s ease;
+  border: 1px solid #e5e7eb;
+}
+
+.AssignmentCard:hover {
+  box-shadow: 0 8px 25px -5px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.AssignmentContent {
+  display: grid;
+  grid-template-columns: 1.5fr 1.6fr 1.1fr 1fr auto;
+  gap: 14px;
+  align-items: center;
+  padding: 20px 16px 20px 20px;
+}
+
+/* Información del estudiante */
+.StudentInfo { min-width: 200px; }
+
+.StudentHeader h3 {
+  margin: 0 0 8px 4px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.StudentDetails { display: flex; flex-direction: column; gap: 4px; margin-left: 4px; }
+
+.SchoolInfo { min-width: 200px; margin-left: -8px; }
+
+.Rut {
+  font-size: 14px;
+  color: #6b7280;
+  font-family: 'Courier New', monospace;
+}
+
+.LevelBadge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  width: fit-content;
+}
+
+.LevelBadge.basica { background: #f3f4f6; color: #374151; border: 1px solid #d1d5db; }
+.LevelBadge.media { background: #dbeafe; color: #1e40af; border: 1px solid #93c5fd; }
+
+/* Información del colegio */
+.SchoolInfo { min-width: 200px; }
+
+.SchoolHeader { display: flex; align-items: flex-start; gap: 6px; }
+
+.SchoolIcon { color: #6b7280; font-size: 20px; margin-top: 2px; }
+
+.SchoolDetails h4 {
+  margin: 0 0 6px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.SupervisorInfo { display: flex; align-items: center; gap: 4px; font-size: 14px; color: #6b7280; margin-left: -2px; }
+.LockIcon { font-size: 14px; color: #9ca3af; }
+
+/* Información de fechas */
+.DateInfo { display: flex; align-items: center; gap: 8px; font-size: 14px; color: #374151; min-width: 180px; }
+.DateIcon { font-size: 18px; color: #6b7280; }
+
+/* Información de la práctica */
+.PracticeInfo { min-width: 200px; }
+
+.PracticeDetails { display: flex; flex-direction: column; gap: 8px; }
+
+.PracticeType { display: flex; align-items: center; gap: 8px; font-size: 14px; color: #374151; }
+.TypeIcon { font-size: 18px; color: #6b7280; }
+
+/* Estados */
+.StatusSection { display: flex; justify-content: center; }
+
+.StatusBadge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.StatusBadge.en_curso { background: #fef08a; color: #854d0e; border: 1px solid #facc15; }
+.StatusBadge.aprobado { background: #dcfce7; color: #166534; border: 1px solid #bbf7d0; }
+.StatusBadge.reprobado { background: #fee2e2; color: #b91c1c; border: 1px solid #fecaca; }
+
+/* Botón de detalles */
+.ActionSection { display: flex; justify-content: flex-end; }
+
+.DetailsBtn {
+  color: #6b7280;
+  border-color: #d1d5db;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-weight: 500;
+  font-size: 14px;
+  text-transform: none;
+  transition: all 0.2s ease;
+}
+
+.DetailsBtn:hover { background-color: #f8fafc; border-color: #9ca3af; color: #374151; }
+
+/* Paginador */
+.list-paginator {
+  padding: 8px 16px;
+  border-top: 1px solid #e5e7eb;
+  background: #fafafa;
+  border-radius: 0 0 14px 14px;
+  margin-top: 0;
+}
+
+/* Mensaje vacío */
+.EmptyCard { margin-top: 24px; text-align: center; background: #f8fafc; }
+
+.EmptyContent {
+  display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 40px 20px;
+}
+
+.EmptyContent mat-icon { font-size: 48px; color: #9ca3af; width: 48px; height: 48px; }
+
+.EmptyContent h3 { margin: 0; font-size: 18px; font-weight: 600; color: #374151; }
+.EmptyContent p { margin: 0; font-size: 14px; color: #6b7280; }
+
+/* Modal de detalles */
+.DetailsDialog {
+  position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 1000;
+  display: flex; align-items: center; justify-content: center;
+}
+
+.DialogOverlay {
+  position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.5); backdrop-filter: blur(4px);
+}
+
+.DialogContent {
+  position: relative; background: white; border-radius: 16px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  max-width: 800px; width: 90%; max-height: 90vh; overflow: hidden;
+  display: flex; flex-direction: column;
+}
+
+.DialogHeader {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 24px 24px 0; border-bottom: 1px solid #e5e7eb; margin-bottom: 24px;
+}
+
+.DialogHeader h2 { margin: 0; font-size: 24px; font-weight: 600; color: #1f2937; }
+.CloseBtn { color: #6b7280; }
+
+.DialogBody { padding: 0 24px; overflow-y: auto; flex: 1; }
+
+.DetailsSections { display: flex; flex-direction: column; gap: 24px; }
+
+.DetailSection {
+  background: #f8fafc; border-radius: 12px; padding: 20px; border: 1px solid #e2e8f0;
+}
+
+.SectionTitle {
+  display: flex; align-items: center; gap: 8px; margin: 0 0 16px 0;
+  font-size: 18px; font-weight: 600; color: #1f2937;
+}
+
+.SectionTitle mat-icon { color: #6b7280; }
+
+.DetailsGrid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px;
+}
+
+.DetailItem { display: flex; flex-direction: column; gap: 4px; }
+
+.DetailItem label {
+  font-size: 14px; font-weight: 500; color: #6b7280; text-transform: uppercase; letter-spacing: 0.5px;
+}
+
+.DetailItem span { font-size: 16px; color: #1f2937; font-weight: 500; }
+
+/* Colaboradores */
+.CollaboratorsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.CollaboratorRow {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 12px 16px;
+}
+
+.CollaboratorInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.CollaboratorName {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.CollaboratorCargo {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.CollaboratorEmail {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* Tutores */
+.TutorsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.TutorRow {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 12px 16px;
+}
+
+.TutorInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.TutorName {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.TutorRole {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.TutorEmail {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* Actividades */
+.ActivitiesList { display: flex; flex-direction: column; gap: 12px; }
+
+.ActivityItem { background: white; border: 1px solid #e5e7eb; border-radius: 8px; padding: 16px; }
+
+.ActivityHeader {
+  display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;
+}
+
+.ActivityHeader h4 { margin: 0; font-size: 16px; font-weight: 600; color: #1f2937; }
+
+.ActivityStatus {
+  display: flex; align-items: center; gap: 4px; font-size: 14px; font-weight: 500;
+  padding: 4px 8px; border-radius: 6px;
+}
+
+.ActivityStatus.completed { background: #dcfce7; color: #166534; }
+.ActivityStatus.pending { background: #fef3c7; color: #92400e; }
+
+.ActivityDescription { margin: 8px 0; font-size: 14px; color: #6b7280; line-height: 1.5; }
+
+.ActivityDate { display: flex; align-items: center; gap: 6px; font-size: 14px; color: #9ca3af; }
+.ActivityDate mat-icon { font-size: 16px; }
+
+.NoActivities { margin: 0; font-size: 14px; color: #6b7280; font-style: italic; }
+
+.DialogActions { padding: 24px; border-top: 1px solid #e5e7eb; display: flex; justify-content: flex-end; gap: 12px; }
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .AssignmentContent { grid-template-columns: 1fr; gap: 16px; text-align: center; }
+  .StudentDetails { align-items: center; }
+  .SchoolHeader { justify-content: center; }
+  .DialogContent { width: 95%; max-height: 95vh; }
+  .DetailsGrid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  .Container { padding: 0 12px; }
+  .Headline h1 { font-size: 24px; }
+  .AssignmentContent { padding: 16px; }
+  .StudentHeader h3 { font-size: 16px; }
+  .SchoolDetails h4 { font-size: 14px; }
+  .DialogHeader { padding: 16px 16px 0; }
+  .DialogBody { padding: 0 16px; }
+  .DetailSection { padding: 16px; }
+  .DialogActions { padding: 16px; }
+}
+
+/* Formulario mejorado (igual que colaboradores) */
+.FormContainer {
+  margin-bottom: 20px; transition: all 0.3s ease; overflow: hidden; max-height: 0; opacity: 0;
+}
+
+.FormContainer.FormOpen { max-height: 1000px; opacity: 1; }
+
+.FormCard { 
+  margin: 0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e2e8f0;
+}
+
+.FormHeader {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 24px 24px 0; border-bottom: 1px solid #f1f5f9; margin-bottom: 24px;
+}
+
+.FormTitleSection { display: flex; align-items: center; gap: 12px; flex: 1; }
+
+.FormIcon {
+  width: 40px; height: 40px; background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; flex-shrink: 0;
+}
+
+.FormTitles h2 { margin: 0; font-size: 20px; font-weight: 600; color: #1e293b; }
+.FormTitles p { margin: 4px 0 0; font-size: 14px; color: #64748b; }
+
+.CloseFormBtn { color: #64748b; transition: color 0.2s ease; }
+.CloseFormBtn:hover { color: #ef4444; }
+
+.FormContent { padding: 0 24px 24px; }
+
+.FormGrid { display: flex; flex-direction: column; gap: 20px; }
+
+.FormRow { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+
+.FormField.FullWidth { grid-column: 1 / -1; }
+
+.FormActions { 
+  display: flex; justify-content: flex-end; gap: 12px; margin-top: 32px; padding-top: 24px; border-top: 1px solid #f1f5f9;
+}
+
+.CancelBtn {
+  color: #64748b; border-color: #d1d5db; border-radius: 8px; padding: 12px 24px;
+  font-weight: 500; font-size: 14px; text-transform: none; transition: all 0.2s ease; min-width: 100px;
+}
+
+.CancelBtn:hover { background-color: #f8fafc; border-color: #9ca3af; color: #374151; }
+
+.SubmitBtn {
+  background: white; color: #374151; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  border: 1px solid #d1d5db; border-radius: 8px; padding: 12px 24px; font-weight: 600;
+  font-size: 14px; text-transform: none; letter-spacing: 0.025em; transition: all 0.2s ease; min-width: 120px;
+}
+
+.SubmitBtn:hover {
+  background: #f9fafb; box-shadow: 0 6px 8px -1px rgba(0, 0, 0, 0.15);
+  transform: translateY(-1px); border-color: #9ca3af;
+}
+
+.SubmitBtn:active { transform: translateY(0); box-shadow: 0 2px 4px -1px rgba(0, 0, 0, 0.1); }
+
+.SubmitBtn mat-icon { margin-right: 8px; font-size: 18px; color: #374151; }
+
+@media (max-width: 768px) { 
+  .FormRow { grid-template-columns: 1fr; gap: 12px; }
+  .FormHeader { padding: 20px 20px 0; }
+  .FormContent { padding: 0 20px 20px; }
+  .FormActions { flex-direction: column; }
+  .FormActions button { width: 100%; }
+}
